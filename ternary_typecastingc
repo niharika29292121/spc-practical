@@ -1,0 +1,25 @@
+
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    float b = 5.75;
+    char c = 'A';
+
+    float result1;
+    int result2;
+    int result3;
+
+    result1 = (float)a;
+    result2 = (int)b;
+    result3 = (int)c;
+
+    printf("Integer to Float = %.2f\n", result1);
+    printf("Float to Integer = %d\n", result2);
+    printf("Character to Integer = %d\n", result3);
+
+    printf("Integer to Character = %c\n", (char)a);
+
+    return 0;
+}

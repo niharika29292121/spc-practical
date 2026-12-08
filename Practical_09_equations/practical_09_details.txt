@@ -1,0 +1,54 @@
+Structured Programming Concepts (26CSE0105)
+Name: Niharika | Roll No.: 2610991103 | Group No. 12 | Sem: 1st, BE (CSE)
+Chitkara University, Punjab
+Submitted To: Dr. Kamal
+------------------------------------------------------------
+Experiment No. 9
+
+Aim:
+Write a program to evaluate each of the following equations. (i) V = u + at (ii) S = ut + 1/2at^2 (iii) T = 2*a + sqrt(b) + 9c (iv) H = sqrt(b^2 + p^2)
+
+Concept Used:
+Translating mathematical formulas into C expressions, operator precedence, floating-point arithmetic and the math.h library functions sqrt() and pow(). Compile with the -lm option.
+
+Source Code File:
+practical_09_equations.c
+
+Program:
+#include <stdio.h>
+#include <math.h>
+
+int main()
+{
+    float u, a, t, V, S;
+    float b, c, p, T, H;
+
+    printf("Enter u, a and t: ");
+    scanf("%f %f %f", &u, &a, &t);
+    V = u + a * t;
+    S = u * t + 0.5 * a * t * t;
+    printf("V = %.2f\n", V);
+    printf("S = %.2f\n", S);
+
+    printf("\nEnter a, b and c: ");
+    scanf("%f %f %f", &a, &b, &c);
+    T = 2 * a + sqrt(b) + 9 * c;
+    printf("T = %.2f\n", T);
+
+    printf("\nEnter b and p: ");
+    scanf("%f %f", &b, &p);
+    H = sqrt(pow(b, 2) + pow(p, 2));
+    printf("H = %.2f\n", H);
+    return 0;
+}
+
+Output:
+Enter u, a and t: 5 2 3
+V = 11.00
+S = 24.00
+
+Enter a, b and c: 2 16 4
+T = 44.00
+
+Enter b and p: 3 4
+H = 5.00

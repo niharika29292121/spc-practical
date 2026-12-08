@@ -1,0 +1,100 @@
+Structured Programming Concepts (26CSE0105)
+Name: Niharika | Roll No.: 2610991103 | Group No. 12 | Sem: 1st, BE (CSE)
+Chitkara University, Punjab
+Submitted To: Dr. Kamal
+------------------------------------------------------------
+Experiment No. 7
+
+Aim:
+Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+Concept Used:
+Operators in C: arithmetic, relational, logical (&&, ||, !), assignment and compound assignment, pre/post increment and decrement, and bitwise operators (&, |, ^, ~, <<, >>).
+
+Source Code File:
+practical_07_operators.c
+
+Program:
+#include <stdio.h>
+
+int main()
+{
+    int a = 10, b = 5;
+    int x = 6, y = 3;
+
+    printf("Arithmetic Operators\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+    printf("Division = %d\n", a / b);
+    printf("Modulus = %d\n", a % b);
+
+    printf("\nRelational Operators\n");
+    printf("a > b = %d\n", a > b);
+    printf("a < b = %d\n", a < b);
+    printf("a == b = %d\n", a == b);
+    printf("a != b = %d\n", a != b);
+
+    printf("\nLogical Operators\n");
+    printf("(a > b) && (x > y) = %d\n", (a > b) && (x > y));
+    printf("(a < b) || (x > y) = %d\n", (a < b) || (x > y));
+    printf("!(a > b) = %d\n", !(a > b));
+
+    printf("\nAssignment Operators\n");
+    a += 2;
+    printf("a += 2 gives %d\n", a);
+    a -= 2;
+    printf("a -= 2 gives %d\n", a);
+
+    printf("\nIncrement and Decrement\n");
+    printf("a++ = %d\n", a++);
+    printf("After increment = %d\n", a);
+    printf("b-- = %d\n", b--);
+    printf("After decrement = %d\n", b);
+
+    printf("\nBitwise Operators\n");
+    printf("x & y = %d\n", x & y);
+    printf("x | y = %d\n", x | y);
+    printf("x ^ y = %d\n", x ^ y);
+    printf("~x = %d\n", ~x);
+    printf("x << 1 = %d\n", x << 1);
+    printf("x >> 1 = %d\n", x >> 1);
+    return 0;
+}
+
+Output:
+Arithmetic Operators
+Addition = 15
+Subtraction = 5
+Multiplication = 50
+Division = 2
+Modulus = 0
+
+Relational Operators
+a > b = 1
+a < b = 0
+a == b = 0
+a != b = 1
+
+Logical Operators
+(a > b) && (x > y) = 1
+(a < b) || (x > y) = 1
+!(a > b) = 0
+
+Assignment Operators
+a += 2 gives 12
+a -= 2 gives 10
+
+Increment and Decrement
+a++ = 10
+After increment = 11
+b-- = 5
+After decrement = 4
+
+Bitwise Operators
+x & y = 2
+x | y = 7
+x ^ y = 5
+~x = -7
+x << 1 = 12
+x >> 1 = 3

@@ -1,0 +1,30 @@
+Structured Programming Concepts (26CSE0105)
+Name: Niharika | Roll No.: 2610991103 | Group No. 12 | Sem: 1st, BE (CSE)
+Chitkara University, Punjab
+Submitted To: Dr. Kamal
+------------------------------------------------------------
+Experiment No. 2
+
+Aim:
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+Concept Used:
+Basic syntax of C language, use of single-line and multi-line comments, declaration and use of the main() function, and displaying the "Hello, C!" message using the printf() statement.
+
+Source Code File:
+practical_02_hello_c.c
+
+Program:
+#include <stdio.h>
+
+/* Multi-line comment:
+   program to print Hello, C! */
+int main()
+{
+    // This is a single-line comment
+    printf("Hello, C!\n");
+    return 0;
+}
+
+Output:
+Hello, C!

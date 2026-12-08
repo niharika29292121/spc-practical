@@ -1,0 +1,45 @@
+Structured Programming Concepts (26CSE0105)
+Name: Niharika | Roll No.: 2610991103 | Group No. 12 | Sem: 1st, BE (CSE)
+Chitkara University, Punjab
+Submitted To: Dr. Kamal
+------------------------------------------------------------
+Experiment No. 13
+
+Aim:
+Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concept Used:
+Loops with the modulus (%) and division (/) operators to extract digits, counter variables and building a reversed number.
+
+Source Code File:
+practical_13_count_digits_reverse.c
+
+Program:
+#include <stdio.h>
+
+int main()
+{
+    int n, t, count = 0, rev = 0;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    t = n;
+    if (t == 0)
+        count = 1;
+    while (t != 0)
+    {
+        count++;
+        rev = rev * 10 + t % 10;
+        t = t / 10;
+    }
+
+    printf("Number of digits = %d\n", count);
+    printf("Reverse of %d = %d\n", n, rev);
+    return 0;
+}
+
+Output:
+Enter a number: 12345
+Number of digits = 5
+Reverse of 12345 = 54321

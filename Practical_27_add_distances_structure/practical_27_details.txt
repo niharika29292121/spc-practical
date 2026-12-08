@@ -1,0 +1,51 @@
+Structured Programming Concepts (26CSE0105)
+Name: Niharika | Roll No.: 2610991103 | Group No. 12 | Sem: 1st, BE (CSE)
+Chitkara University, Punjab
+Submitted To: Dr. Kamal
+------------------------------------------------------------
+Experiment No. 27
+
+Aim:
+Create a program to add two distances in inch & feet using the concept of structures.
+
+Concept Used:
+Structures with multiple members, accessing members with the dot operator, and normalising inches to feet (1 foot = 12 inches).
+
+Source Code File:
+practical_27_add_distances_structure.c
+
+Program:
+#include <stdio.h>
+
+struct Distance
+{
+    int feet;
+    int inches;
+};
+
+int main()
+{
+    struct Distance d1, d2, sum;
+
+    printf("Enter first distance (feet inches): ");
+    scanf("%d %d", &d1.feet, &d1.inches);
+    printf("Enter second distance (feet inches): ");
+    scanf("%d %d", &d2.feet, &d2.inches);
+
+    sum.feet = d1.feet + d2.feet;
+    sum.inches = d1.inches + d2.inches;
+
+    if (sum.inches >= 12)
+    {
+        sum.feet = sum.feet + sum.inches / 12;
+        sum.inches = sum.inches % 12;
+    }
+
+    printf("Sum of distances = %d feet %d inches\n", sum.feet, sum.inches);
+    return 0;
+}
+
+Output:
+Enter first distance (feet inches): 5 8
+Enter second distance (feet inches): 3 9
+Sum of distances = 9 feet 5 inches

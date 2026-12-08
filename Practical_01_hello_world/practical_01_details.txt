@@ -1,0 +1,27 @@
+Structured Programming Concepts (26CSE0105)
+Name: Niharika | Roll No.: 2610991103 | Group No. 12 | Sem: 1st, BE (CSE)
+Chitkara University, Punjab
+Submitted To: Dr. Kamal
+------------------------------------------------------------
+Experiment No. 1
+
+Aim:
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program.
+
+Concept Used:
+Installation and configuration of GCC compiler with an IDE, basic structure of a C program, use of header file (stdio.h), main() function, printf() statement and compiling and running a C program.
+
+Source Code File:
+practical_01_hello_world.c
+
+Program:
+#include <stdio.h>
+
+int main()
+{
+    printf("Hello, World!\n");
+    return 0;
+}
+
+Output:
+Hello, World!

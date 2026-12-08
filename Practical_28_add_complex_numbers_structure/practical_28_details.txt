@@ -1,0 +1,51 @@
+Structured Programming Concepts (26CSE0105)
+Name: Niharika | Roll No.: 2610991103 | Group No. 12 | Sem: 1st, BE (CSE)
+Chitkara University, Punjab
+Submitted To: Dr. Kamal
+------------------------------------------------------------
+Experiment No. 28
+
+Aim:
+Create a program to add two complex numbers using the concept of structures in C.
+
+Concept Used:
+Structures to represent a complex number (real and imaginary parts), functions returning a structure and adding corresponding parts.
+
+Source Code File:
+practical_28_add_complex_numbers_structure.c
+
+Program:
+#include <stdio.h>
+
+struct Complex
+{
+    float real;
+    float imag;
+};
+
+struct Complex add(struct Complex x, struct Complex y)
+{
+    struct Complex result;
+    result.real = x.real + y.real;
+    result.imag = x.imag + y.imag;
+    return result;
+}
+
+int main()
+{
+    struct Complex c1, c2, sum;
+
+    printf("Enter real and imaginary part of first complex number: ");
+    scanf("%f %f", &c1.real, &c1.imag);
+    printf("Enter real and imaginary part of second complex number: ");
+    scanf("%f %f", &c2.real, &c2.imag);
+
+    sum = add(c1, c2);
+    printf("Sum = %.2f + %.2fi\n", sum.real, sum.imag);
+    return 0;
+}
+
+Output:
+Enter real and imaginary part of first complex number: 3 4
+Enter real and imaginary part of second complex number: 5 2
+Sum = 8.00 + 6.00i

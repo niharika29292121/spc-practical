@@ -1,0 +1,38 @@
+Structured Programming Concepts (26CSE0105)
+Name: Niharika | Roll No.: 2610991103 | Group No. 12 | Sem: 1st, BE (CSE)
+Chitkara University, Punjab
+Submitted To: Dr. Kamal
+------------------------------------------------------------
+Experiment No. 14
+
+Aim:
+Implement a program to generate the Fibonacci series.
+
+Concept Used:
+Series generation using a loop, swapping/updating variables, where each term is the sum of the previous two terms.
+
+Source Code File:
+practical_14_fibonacci_series.c
+
+Program:
+#include <stdio.h>
+
+int main()
+{
+    int a = 0, b = 1, c, i;
+
+    printf("First 10 Fibonacci numbers:\n");
+    for (i = 1; i <= 10; i++)
+    {
+        printf("%d ", a);
+        c = a + b;
+        a = b;
+        b = c;
+    }
+    printf("\n");
+    return 0;
+}
+
+Output:
+First 10 Fibonacci numbers:
+0 1 1 2 3 5 8 13 21 34

@@ -1,0 +1,40 @@
+Structured Programming Concepts (26CSE0105)
+Name: Niharika | Roll No.: 2610991103 | Group No. 12 | Sem: 1st, BE (CSE)
+Chitkara University, Punjab
+Submitted To: Dr. Kamal
+------------------------------------------------------------
+Experiment No. 3
+
+Aim:
+Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+Concept Used:
+Preprocessor directives (#include, #define), symbolic constants, function-like macros with arguments, and the effect of single-line and multi-line comments, which are ignored by the compiler.
+
+Source Code File:
+practical_03_macros_preprocessor.c
+
+Program:
+#include <stdio.h>
+
+#define PI 3.14
+#define MAX 100
+#define AREA(r) (PI * (r) * (r))
+
+int main()
+{
+    int radius = 5;
+
+    /* Multi-line comment: ignored by the compiler */
+    printf("Value of PI = %.2f\n", PI);
+    printf("Value of MAX = %d\n", MAX);
+    printf("Area of circle = %.2f\n", AREA(radius));
+
+    // printf("This line is commented, so it will not run\n");
+    return 0;
+}
+
+Output:
+Value of PI = 3.14
+Value of MAX = 100
+Area of circle = 78.50

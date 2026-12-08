@@ -1,0 +1,60 @@
+Structured Programming Concepts (26CSE0105)
+Name: Niharika | Roll No.: 2610991103 | Group No. 12 | Sem: 1st, BE (CSE)
+Chitkara University, Punjab
+Submitted To: Dr. Kamal
+------------------------------------------------------------
+Experiment No. 23
+
+Aim:
+Practice while an array of integers is given, find all duplicates in the array.
+
+Concept Used:
+Arrays, nested loops for comparing elements, and using a flag to print each duplicate value only once.
+
+Source Code File:
+practical_23_find_duplicates_array.c
+
+Program:
+#include <stdio.h>
+
+int main()
+{
+    int a[100], n, i, j, k, found = 0, seen;
+
+    printf("Enter size of array: ");
+    scanf("%d", &n);
+    printf("Enter array elements:\n");
+    for (i = 0; i < n; i++)
+        scanf("%d", &a[i]);
+
+    printf("Duplicate elements are: ");
+    for (i = 0; i < n; i++)
+    {
+        seen = 0;
+        for (k = 0; k < i; k++)        /* already reported? */
+            if (a[k] == a[i])
+                seen = 1;
+        if (seen)
+            continue;
+
+        for (j = i + 1; j < n; j++)
+        {
+            if (a[i] == a[j])
+            {
+                printf("%d ", a[i]);
+                found = 1;
+                break;
+            }
+        }
+    }
+    if (found == 0)
+        printf("No duplicates");
+    printf("\n");
+    return 0;
+}
+
+Output:
+Enter size of array: 7
+Enter array elements:
+1 2 3 2 4 5 3
+Duplicate elements are: 2 3
